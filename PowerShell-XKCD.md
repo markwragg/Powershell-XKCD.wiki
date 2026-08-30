@@ -4,4 +4,4 @@ This repo hosts a PowerShell Module named XKCD, which can be used to query, view
 
 Please respect the licensing of this content, as described here: https://xkcd.com/license.html
 
-You can view the help pages of each of the XKCD module's cmdlets via the sidebar.
+You can view the help pages for each of the PowerShell cmdlets provided by this module via the sidebar.
