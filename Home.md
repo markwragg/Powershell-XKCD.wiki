@@ -1,5 +1,7 @@
 This PowerShell module provides cmdlets for querying, downloading and displaying the excellent webcomics published by Randall Munroe at https://xkcd.com. Randall provides an [open API](https://xkcd.com/json.html) for his comics, which this module uses to query the metadata for each comic. The results of the API are also cached locally in the module, so that once it has been loaded once it does not require internet access to query again. 
 
+<img width="798" height="680" alt="image" src="https://github.com/user-attachments/assets/b5e26522-b435-4066-b878-f3ef9b6b3bae" />
+
 ## History
 
 When this module was initially written back in 2017, it just wrapped the API and added some controls that allowed a user to return a specific or random comic, or a random comic within a specified range via a cmdlet called `Get-XKCD`. My motivation at the time was just as a way to demonstrate [how to use parameter sets in PowerShell](https://wragg.io/create-dynamic-powershell-functions-with-parameter-sets/), which allow a PowerShell function to be executed in different ways by providing different combinations of inputs that work with each other. For example, `-Min` and `-Max` only work when provided with `-Random`.
