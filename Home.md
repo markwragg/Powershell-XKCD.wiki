@@ -167,7 +167,9 @@ Open the XKCD Terminal User Interface:
 Start-XKCD
 ```
 
+<center>
 <img width="797" height="678" alt="image" src="https://github.com/user-attachments/assets/34f9762a-c249-45a8-b69a-366e1e3d5f1d" />
+<center/>
 
 Save a default setting for use by all applicable cmdlets. 
 
