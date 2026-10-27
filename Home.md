@@ -206,7 +206,7 @@ Start-XKCD
 >   - `R` displays a random comic from the full archive.
 >   - `N` or the `right arrow` displays the next comic (does nothing once you reach the latest comic).
 >   - `L` displays the latest comic.
->   - `Q` or Escape exits back to your normal console.
+>   - `Q` or `Escape` exits back to your normal console.
 
 ### Set-XKCDDefault
 
