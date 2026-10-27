@@ -71,6 +71,8 @@ To view the PowerShell help output for any of the cmdlets in the module, see the
 
 ## Usage Examples
 
+### Get-XKCD
+
 Return details of the latest comic:
 
 ```powershell
@@ -115,6 +117,8 @@ Open a comic in your default web browser:
 Get-XKCD -Number 123 -Open
 ```
 
+### Show-XKCD
+
 Render the latest comic in the terminal:
 
 ```powershell
@@ -122,6 +126,7 @@ Show-XKCD
 ```
 <img width="798" height="499" alt="image" src="https://github.com/user-attachments/assets/03ade300-720d-4bcd-a846-664d03d479a3" />
 
+### Find-XKCD
 
 Find comics that match a specified string in the comic title:
 
@@ -152,6 +157,8 @@ Num    Date       Title                                         Img
 ...
 ```
 
+### Start-XKCD
+
 Open the XKCD Terminal User Interface:
 
 > You can also specify `-Number` for a specified comic, and `-Random`, `-Min`, `-Max`. You could also chain `Get-XKCD` into this cmdlet, for example `Get-XKCD -Random -Min 1000 -Max 2000 | Start-XKCD`.
@@ -177,6 +184,8 @@ Save a default setting for use by all applicable cmdlets.
 >    `-Discussion`        Default for -Discussion on Get-XKCDExplanation and Show-XKCDExplanation.
 >    `-Full`              Default for -Full on Get-XKCDExplanation and Show-XKCDExplanation.
 >    `-Offline`           Default for -Offline on Get-XKCD, Show-XKCD, Start-XKCD, Find-XKCD, Export-XKCDTerminalImage and Test-XKCD.
+
+### Set-XKCDDefault
 
 For example:
 
