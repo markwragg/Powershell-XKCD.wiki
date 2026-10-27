@@ -55,6 +55,8 @@ To view the PowerShell help output for any of the cmdlets in the module, see the
 
 ## Cmdlets
 
+This module provides the following cmdlets:
+
 | Cmdlet | Synopsis |
 | --- | --- |
 | [Get-XKCD](https://github.com/markwragg/Powershell-XKCD/wiki/Get-XKCD) | Gets the details of the comics @ https://xkcd.com/. Optionally can download the comic images. |
