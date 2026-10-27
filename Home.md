@@ -22,7 +22,18 @@ My motivation at the time was just as a way to demonstrate [how to use parameter
 
 In 2018 I made some fixes to allow the module to work properly cross-platform, due to the release of PowerShell Core (now PowerShell 7). 
 
-In 2019, I added a `Find-XKCD` cmdlet, which uses the cache of the comic APIs (and refreshes it when out of date) to allow you to find a specific comic based on matching text in its title. I also added an `-Open` switch to `Get-XKCD` so that you could query for a specific comic and trigger its URL to open in your default web browser. I added a safety net to this, so that if you tried to open more than 10 comics at once it prompted you, unless you use `-Force`, so you didn't inadvertently DoS yourself.
+In 2019, I added a `Find-XKCD` cmdlet, which uses the cache of the comic APIs (and refreshes it when out of date) to allow you to find a specific comic based on matching text in its title.
+
+```powershell
+Find-XKCD -Query Romance
+```
+```plaintext
+Num    Date       Title                                         Img
+---    ----       -----                                         ---
+919    2011-07-01 Tween Bromance                                https://imgs.xkcd.com/comic…
+```
+
+I also added an `-Open` switch to `Get-XKCD` so that you could query for a specific comic and trigger its URL to open in your default web browser. I added a safety net to this, so that if you tried to open more than 10 comics at once it prompted you, unless you use `-Force`, so you didn't inadvertently DoS yourself.
 
 After this, the module went untouched for a number of years, but in 2026 someone raised an [issue](https://github.com/markwragg/Powershell-XKCD/issues/8) advising me that there are now high quality versions of each of the comic images (you just add 2x in the URL). The API doesn't expose these URLs directly, but they can be inferred. I updated `Get-XKCD` so that if you provide a `-HighQuality` switch with `-Download` you'd get the High quality image instead of the standard one, where it exists.
 
