@@ -198,23 +198,33 @@ Start-XKCD
 
 <img width="797" height="678" alt="image" src="https://github.com/user-attachments/assets/34f9762a-c249-45a8-b69a-366e1e3d5f1d" />
 
+>Controls:
+>
+>   - `G` prompts for a comic number to jump straight to.
+>   - `F` displays the first comic (#1).
+>   - `P` or the `left arrow` displays the previous comic (does nothing at comic #1).
+>   - `R` displays a random comic from the full archive.
+>   - `N` or the `right arrow` displays the next comic (does nothing once you reach the latest comic).
+>   - `L` displays the latest comic.
+>   - `Q` or Escape exits back to your normal console.
+
+### Set-XKCDDefault
+
 Save a default setting for use by all applicable cmdlets. 
 
 >Supported preferences:
 >
->    `-HighQuality`       Default for -HighQuality on Get-XKCD, Show-XKCD, Start-XKCD, Get-XKCDExplanation, Show-XKCDExplanation and Export-XKCDTerminalImage.
->    `-Path`              Default download directory for Get-XKCD -Download, and default save directory for Export-XKCDTerminalImage.
->    `-FullSearch`        Default for -FullSearch on Find-XKCD.
->    `-SkipCacheRefresh`  Default for -SkipCacheRefresh on Find-XKCD.
->    `-CachePath`         Default comic data cache location for Update-XKCDCache, Get-XKCDCache and Find-XKCD.
->    `-StatePath`         Default location of the most-recently-viewed record for Show-XKCD, Start-XKCD, Get-XKCD -Show and Test-XKCD.
->    `-Explanation`       Default for -Explanation on Get-XKCDExplanation and Show-XKCDExplanation.
->    `-Transcript`        Default for -Transcript on Get-XKCDExplanation and Show-XKCDExplanation.
->    `-Discussion`        Default for -Discussion on Get-XKCDExplanation and Show-XKCDExplanation.
->    `-Full`              Default for -Full on Get-XKCDExplanation and Show-XKCDExplanation.
->    `-Offline`           Default for -Offline on Get-XKCD, Show-XKCD, Start-XKCD, Find-XKCD, Export-XKCDTerminalImage and Test-XKCD.
-
-### Set-XKCDDefault
+>   - `-HighQuality`       Default for -HighQuality on Get-XKCD, Show-XKCD, Start-XKCD, Get-XKCDExplanation, Show-XKCDExplanation and Export-XKCDTerminalImage.
+>   - `-Path`              Default download directory for Get-XKCD -Download, and default save directory for Export-XKCDTerminalImage.
+>   - `-FullSearch`        Default for -FullSearch on Find-XKCD.
+>   - `-SkipCacheRefresh`  Default for -SkipCacheRefresh on Find-XKCD.
+>   - `-CachePath`         Default comic data cache location for Update-XKCDCache, Get-XKCDCache and Find-XKCD.
+>   - `-StatePath`         Default location of the most-recently-viewed record for Show-XKCD, Start-XKCD, Get-XKCD -Show and Test-XKCD.
+>   - `-Explanation`       Default for -Explanation on Get-XKCDExplanation and Show-XKCDExplanation.
+>   - `-Transcript`        Default for -Transcript on Get-XKCDExplanation and Show-XKCDExplanation.
+>   - `-Discussion`        Default for -Discussion on Get-XKCDExplanation and Show-XKCDExplanation.
+>   - `-Full`              Default for -Full on Get-XKCDExplanation and Show-XKCDExplanation.
+>   - `-Offline`           Default for -Offline on Get-XKCD, Show-XKCD, Start-XKCD, Find-XKCD, Export-XKCDTerminalImage and Test-XKCD.
 
 For example:
 
