@@ -4,7 +4,21 @@ This PowerShell module provides cmdlets for querying, downloading and displaying
 
 ## History
 
-When this module was initially written back in 2017, it just wrapped the API and added some controls that allowed a user to return a specific or random comic, or a random comic within a specified range via a cmdlet called `Get-XKCD`. My motivation at the time was just as a way to demonstrate [how to use parameter sets in PowerShell](https://wragg.io/create-dynamic-powershell-functions-with-parameter-sets/), which allow a PowerShell function to be executed in different ways by providing different combinations of inputs that work with each other. For example, `-Min` and `-Max` only work when provided with `-Random`.
+When this module was initially written back in 2017, it just wrapped the API and added some controls that allowed a user to return a specific or random comic, or a random comic within a specified range via a cmdlet called `Get-XKCD`. 
+
+```powershell
+Get-XKCD
+```
+```plaintext
+Num   : 3316
+Title : Siege Engine
+Date  : 2026-10-26
+Alt   : They initially thought the containment structure alone would be sufficient, but for
+        good measure they decided to include the Elephant's Foot inside.
+Img   : https://imgs.xkcd.com/comics/siege_engine.png
+```
+
+My motivation at the time was just as a way to demonstrate [how to use parameter sets in PowerShell](https://wragg.io/create-dynamic-powershell-functions-with-parameter-sets/), which allow a PowerShell function to be executed in different ways by providing different combinations of inputs that work with each other. For example, `-Min` and `-Max` only work when provided with `-Random`.
 
 In 2018 I made some fixes to allow the module to work properly cross-platform, due to the release of PowerShell Core (now PowerShell 7). 
 
