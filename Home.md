@@ -225,6 +225,7 @@ Save a default setting for use by all applicable cmdlets.
 >   - `-Discussion`        Default for -Discussion on Get-XKCDExplanation and Show-XKCDExplanation.
 >   - `-Full`              Default for -Full on Get-XKCDExplanation and Show-XKCDExplanation.
 >   - `-Offline`           Default for -Offline on Get-XKCD, Show-XKCD, Start-XKCD, Find-XKCD, Export-XKCDTerminalImage and Test-XKCD.
+>   - `-AsPlainText`       Default for -AsPlainText on Get-XKCDExplanation.
 
 For example:
 
